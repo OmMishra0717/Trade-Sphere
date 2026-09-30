@@ -1,0 +1,3 @@
+[submodule "Zerodha"]
+	path = Zerodha
+	url = https://github.com/OmMishra0717/Zerodha.git
