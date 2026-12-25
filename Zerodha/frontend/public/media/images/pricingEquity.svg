@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <circle cx="100" cy="100" r="90" fill="#f8f9fa" stroke="#e0e0e0" stroke-width="4"/>
+  <circle cx="100" cy="100" r="70" fill="#ffbd2e"/>
+  <text x="100" y="125" font-family="Arial, sans-serif" font-size="70" font-weight="bold" fill="#fff" text-anchor="middle">₹0</text>
+</svg>

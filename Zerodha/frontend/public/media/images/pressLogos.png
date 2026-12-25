@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 100">
+  <rect width="800" height="100" fill="#f8f9fa" rx="4"/>
+  <text x="80" y="58" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="#888">The Economic Times</text>
+  <text x="340" y="58" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#888">Livemint</text>
+  <text x="490" y="58" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="#888" font-style="italic">Forbes</text>
+  <text x="610" y="58" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#888">CNBC</text>
+</svg>

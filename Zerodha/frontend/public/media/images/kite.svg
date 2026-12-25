@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" rx="10" fill="#f8f9fa"/>
+  <rect x="50" y="50" width="300" height="200" rx="5" fill="#fff" stroke="#e0e0e0" stroke-width="2"/>
+  <line x1="50" y1="90" x2="350" y2="90" stroke="#e0e0e0" stroke-width="2"/>
+  <circle cx="80" cy="70" r="5" fill="#ff5f56"/>
+  <circle cx="100" cy="70" r="5" fill="#ffbd2e"/>
+  <circle cx="120" cy="70" r="5" fill="#27c93f"/>
+  <path d="M100 200 L150 120 L200 160 L280 100" fill="none" stroke="#387ED1" stroke-width="4"/>
+  <text x="200" y="240" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#333" text-anchor="middle">Kite Web / Mobile</text>
+</svg>

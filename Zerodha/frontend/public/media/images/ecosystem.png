@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 500">
+  <rect width="700" height="500" fill="#f8f9fa"/>
+  <!-- Central hub -->
+  <circle cx="350" cy="250" r="60" fill="#387ED1" opacity="0.15" stroke="#387ED1" stroke-width="2"/>
+  <text x="350" y="245" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#387ED1" text-anchor="middle">Zerodha</text>
+  <text x="350" y="265" font-family="Arial, sans-serif" font-size="11" fill="#387ED1" text-anchor="middle">Ecosystem</text>
+  <!-- Kite -->
+  <circle cx="180" cy="150" r="45" fill="#e8f0fe" stroke="#387ED1" stroke-width="1.5"/>
+  <text x="180" y="150" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#333" text-anchor="middle">Kite</text>
+  <text x="180" y="167" font-family="Arial, sans-serif" font-size="9" fill="#666" text-anchor="middle">Trading</text>
+  <line x1="220" y1="175" x2="300" y2="225" stroke="#387ED1" stroke-width="1" opacity="0.4"/>
+  <!-- Console -->
+  <circle cx="520" cy="150" r="45" fill="#e8f0fe" stroke="#387ED1" stroke-width="1.5"/>
+  <text x="520" y="150" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#333" text-anchor="middle">Console</text>
+  <text x="520" y="167" font-family="Arial, sans-serif" font-size="9" fill="#666" text-anchor="middle">Back office</text>
+  <line x1="480" y1="175" x2="400" y2="225" stroke="#387ED1" stroke-width="1" opacity="0.4"/>
+  <!-- Coin -->
+  <circle cx="180" cy="350" r="45" fill="#e8f0fe" stroke="#387ED1" stroke-width="1.5"/>
+  <text x="180" y="350" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#333" text-anchor="middle">Coin</text>
+  <text x="180" y="367" font-family="Arial, sans-serif" font-size="9" fill="#666" text-anchor="middle">Mutual Funds</text>
+  <line x1="220" y1="325" x2="300" y2="275" stroke="#387ED1" stroke-width="1" opacity="0.4"/>
+  <!-- Varsity -->
+  <circle cx="520" cy="350" r="45" fill="#e8f0fe" stroke="#387ED1" stroke-width="1.5"/>
+  <text x="520" y="350" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#333" text-anchor="middle">Varsity</text>
+  <text x="520" y="367" font-family="Arial, sans-serif" font-size="9" fill="#666" text-anchor="middle">Education</text>
+  <line x1="480" y1="325" x2="400" y2="275" stroke="#387ED1" stroke-width="1" opacity="0.4"/>
+</svg>

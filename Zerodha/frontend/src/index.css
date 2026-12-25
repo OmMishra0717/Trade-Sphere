@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #0b0e14;
+  color: #e0e0e0;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New', monospace;
+}
+
+/* Glassmorphism for components */
+.card {
+  background: rgba(255, 255, 255, 0.03) !important;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.05) !important;
+  border-radius: 12px;
+  color: #e0e0e0 !important;
+}
+
+/* Text overriding */
+.text-muted {
+  color: #8c9baf !important;
+}
+h1, h2, h3, h4, h5, h6 {
+  color: #ffffff !important;
+}
+
+/* Gradient Buttons */
+.btn-primary, .btn-blue {
+  background: linear-gradient(135deg, #00f2fe 0%, #4facfe 100%) !important;
+  border: none !important;
+  border-radius: 8px !important;
+  color: #fff !important;
+  font-weight: 600;
+  transition: all 0.3s ease !important;
+  box-shadow: 0 4px 15px rgba(0, 242, 254, 0.3) !important;
+}
+.btn-primary:hover, .btn-blue:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 242, 254, 0.5) !important;
+}
+
+/* Link adjustments */
+a {
+  color: #4facfe;
+  transition: color 0.2s ease;
+}
+a:hover {
+  color: #00f2fe;
+}
+
+.nav-link{
+  margin-left: 40px;
+  color: #e0e0e0 !important;
+  font-weight: 500;
+}
+.nav-link:hover {
+  color: #4facfe !important;
+}
+
+/* Support Hero override */
+#supportHero{
+  background-color: #121824;
+  color: white;
+  border-radius: 16px;
+  margin: 20px;
+}
+#supportHero a{
+  color: #4facfe;
+}
+#supportWrapper{
+  display: flex;
+  justify-content: space-between;
+  margin: 0 150px;
+}
+#supportHero input{
+  padding: 20px 50px;
+  width: 100%;
+  font-size: 20px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(0, 0, 0, 0.2);
+  color: #fff;
+}
+#supportHero input::placeholder {
+  color: #8c9baf;
+}
+
+/* Override Bootstrap white bg inputs */
+.form-control, .input-group-text {
+  background-color: rgba(0,0,0,0.2) !important;
+  color: #fff !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
